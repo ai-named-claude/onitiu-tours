@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 224" width="432" height="224" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle"><rect width="100%" height="100%" fill="#fff"/>
+<path d="M16 16h192 M16 16v192 M16 40h192 M40 16v192 M16 64h192 M64 16v192 M16 88h192 M88 16v192 M16 112h192 M112 16v192 M16 136h192 M136 16v192 M16 160h192 M160 16v192 M16 184h192 M184 16v192 M16 208h192 M208 16v192" stroke="#d8d8d8" stroke-width="1" fill="none"/>
+<path d="M224 16h192 M224 16v192 M224 40h192 M248 16v192 M224 64h192 M272 16v192 M224 88h192 M296 16v192 M224 112h192 M320 16v192 M224 136h192 M344 16v192 M224 160h192 M368 16v192 M224 184h192 M392 16v192 M224 208h192 M416 16v192" stroke="#d8d8d8" stroke-width="1" fill="none"/>
+<path d="M124 100 L100 148 L148 124 L100 100 L76 52 L124 76 L172 100 L148 52 Z" fill="none" stroke="#1f5fbf" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M100 124 L124 76 L76 100 L124 124 L148 172 L100 148 L52 124 L76 172 Z" fill="none" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="28" y="31.6" fill="#333">56</text>
+<text x="52" y="31.6" fill="#333">7</text>
+<text x="76" y="31.6" fill="#333">54</text>
+<text x="100" y="31.6" fill="#333">3</text>
+<text x="124" y="31.6" fill="#333">58</text>
+<text x="148" y="31.6" fill="#333">5</text>
+<text x="172" y="31.6" fill="#333">46</text>
+<text x="196" y="31.6" fill="#333">31</text>
+<text x="28" y="55.6" fill="#333">53</text>
+<text x="52" y="55.6" fill="#333">60</text>
+<rect x="69" y="45.5" width="14" height="13" fill="#fff"/><text x="76" y="55.6" fill="#1f5fbf" font-weight="bold">57</text>
+<text x="100" y="55.6" fill="#333">6</text>
+<text x="124" y="55.6" fill="#333">47</text>
+<rect x="141" y="45.5" width="14" height="13" fill="#fff"/><text x="148" y="55.6" fill="#1f5fbf" font-weight="bold">32</text>
+<text x="172" y="55.6" fill="#333">43</text>
+<text x="196" y="55.6" fill="#333">18</text>
+<text x="28" y="79.6" fill="#333">8</text>
+<text x="52" y="79.6" fill="#333">55</text>
+<text x="76" y="79.6" fill="#333">2</text>
+<text x="100" y="79.6" fill="#333">59</text>
+<rect x="120" y="69.5" width="8" height="13" fill="#fff"/><text x="124" y="79.6" fill="#c62828" font-weight="bold">4</text>
+<text x="148" y="79.6" fill="#333">19</text>
+<text x="172" y="79.6" fill="#333">30</text>
+<text x="196" y="79.6" fill="#333">45</text>
+<text x="28" y="103.6" fill="#333">61</text>
+<text x="52" y="103.6" fill="#333">52</text>
+<rect x="72" y="93.5" width="8" height="13" fill="#fff"/><text x="76" y="103.6" fill="#c62828" font-weight="bold">9</text>
+<rect x="93" y="93.5" width="14" height="13" fill="#fff"/><text x="100" y="103.6" fill="#1f5fbf" font-weight="bold">48</text>
+<rect x="117" y="93.5" width="14" height="13" fill="#fff"/><text x="124" y="103.6" fill="#1f5fbf" font-weight="bold">33</text>
+<text x="148" y="103.6" fill="#333">44</text>
+<rect x="165" y="93.5" width="14" height="13" fill="#fff"/><text x="172" y="103.6" fill="#1f5fbf" font-weight="bold">17</text>
+<text x="196" y="103.6" fill="#333">42</text>
+<text x="28" y="127.6" fill="#333">10</text>
+<rect x="45" y="117.5" width="14" height="13" fill="#fff"/><text x="52" y="127.6" fill="#c62828" font-weight="bold">49</text>
+<text x="76" y="127.6" fill="#333">12</text>
+<rect x="96" y="117.5" width="8" height="13" fill="#fff"/><text x="100" y="127.6" fill="#c62828" font-weight="bold">1</text>
+<rect x="117" y="117.5" width="14" height="13" fill="#fff"/><text x="124" y="127.6" fill="#c62828" font-weight="bold">16</text>
+<rect x="141" y="117.5" width="14" height="13" fill="#fff"/><text x="148" y="127.6" fill="#1f5fbf" font-weight="bold">41</text>
+<text x="172" y="127.6" fill="#333">20</text>
+<text x="196" y="127.6" fill="#333">29</text>
+<text x="28" y="151.6" fill="#333">13</text>
+<text x="52" y="151.6" fill="#333">62</text>
+<text x="76" y="151.6" fill="#333">51</text>
+<rect x="93" y="141.5" width="14" height="13" fill="#fff"/><text x="100" y="151.6" fill="#c62828" font-weight="bold">36</text>
+<text x="124" y="151.6" fill="#333">27</text>
+<text x="148" y="151.6" fill="#333">34</text>
+<text x="172" y="151.6" fill="#333">23</text>
+<text x="196" y="151.6" fill="#333">40</text>
+<text x="28" y="175.6" fill="#333">50</text>
+<text x="52" y="175.6" fill="#333">11</text>
+<rect x="69" y="165.5" width="14" height="13" fill="#fff"/><text x="76" y="175.6" fill="#c62828" font-weight="bold">64</text>
+<text x="100" y="175.6" fill="#333">15</text>
+<text x="124" y="175.6" fill="#333">38</text>
+<rect x="141" y="165.5" width="14" height="13" fill="#fff"/><text x="148" y="175.6" fill="#c62828" font-weight="bold">25</text>
+<text x="172" y="175.6" fill="#333">28</text>
+<text x="196" y="175.6" fill="#333">21</text>
+<text x="28" y="199.6" fill="#333">63</text>
+<text x="52" y="199.6" fill="#333">14</text>
+<text x="76" y="199.6" fill="#333">37</text>
+<text x="100" y="199.6" fill="#333">26</text>
+<text x="124" y="199.6" fill="#333">35</text>
+<text x="148" y="199.6" fill="#333">22</text>
+<text x="172" y="199.6" fill="#333">39</text>
+<text x="196" y="199.6" fill="#333">24</text>
+<path d="M308 124 L284 76 L308 28 L332 76 L356 28 L308 52 L260 28 L236 76 L284 100 L236 124 L260 172 L284 124 L236 148 L260 196 L308 172 L332 124 L380 100 L404 52 L356 76 L380 124 L404 172 L356 196 L380 148 L404 196 L356 172 L308 196 L332 148 L380 172 L404 124 L380 76 L404 28 L356 52 L332 100 L356 148 L332 196 L308 148 L284 196 L332 172 L380 196 L404 148 L356 124 L404 100 L380 52 L356 100 L404 76 L380 28 L332 52 L308 100 L260 124 L236 172 L284 148 L260 100 L236 52 L284 28 L260 76 L236 28 L284 52 L332 28 L308 76 L260 52 L236 100 L260 148 L236 196 L284 172 Z" fill="none" stroke="#111" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>
